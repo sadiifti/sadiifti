@@ -2,24 +2,24 @@
 
   <!-- Animated Cyber-Header SVG -->
   <a href="https://github.com/sadiifti">
-    <img src="./assets/header.svg" width="100%" alt="Md Sadi (Ifte) - Profile Banner" />
+    <img src="./assets/header.svg" width="100%" alt="Md Sadi Iftia - Profile Banner" />
   </a>
 
-  <br /><br />
+  <br />
 
-  <!-- Animated Typing Headline -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Technical+Product+Manager+%7C+FinTech+%26+B2B+Hardware;BSc+Electronic+Information+Engineering+%40+Nanjing+University;Published+IEEE+Researcher+%7C+Smart+Cities+%26+IoT+Security;Seeking+Fully+Funded+Ph.D.+in+the+United+States+🇺🇸;Building+Automated+Platforms+%26+2D+Web+Game+Engines" alt="Typing Headline" />
-  </a>
+  <h3>⚡ Technical PM @ Swiftplus &nbsp;|&nbsp; Systems Architect &nbsp;|&nbsp; AI/ML &amp; IoT Researcher</h3>
 
   <p align="center">
-    <b>Bridging high-throughput FinTech gateways, B2B hardware ecosystems, and intelligent systems.</b>
+    <b>Bridging high-throughput FinTech payment gateways, B2B hardware ecosystems, and intelligent systems.</b>
   </p>
 
   <!-- Social & Direct Connect Badges -->
   <p align="center">
-    <a href="https://linkedin.com/in/sadiifti" target="_blank">
+    <a href="https://linkedin.com/in/mdsadiifti" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://scholar.google.com/scholar?q=Md+Sadi+Iftia+Khairul" target="_blank">
+      <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
     </a>
     <a href="https://pickpindrop.com" target="_blank">
       <img src="https://img.shields.io/badge/Website-pickpindrop.com-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
@@ -27,11 +27,11 @@
     <a href="https://youtube.com/@sadiifti" target="_blank">
       <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
     </a>
-    <a href="mailto:contact@sadiifti.com">
-      <img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <a href="mailto:ifteferdous@gmail.com">
+      <img src="https://img.shields.io/badge/Email-ifteferdous@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://github.com/sadiifti?tab=repositories">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <a href="https://www.kaggle.com/mdsadiiftia" target="_blank">
+      <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
     </a>
   </p>
 
@@ -42,20 +42,20 @@
 ### 👨‍💻 Executive Summary &amp; About Me
 
 ```yaml
-Name: Md Sadi (Ifte)
-Current Base: Shenzhen, Guangdong, China 🇨🇳
-Education: B.Sc. Electronic Information Engineering, Nanjing University (NJU) 🎓
-Primary Role: Technical Product Manager (TPM) & Systems Architect
-Domain Expertise: FinTech (Payment Gateways, eWallets) & B2B Hardware Integration
-Research Interests: Smart Cities, Edge IoT Security, Intrusion Resiliency, Generative AI
+Name: Md Sadi Iftia (MSI Khairul)
+Current Location: Shenzhen, Guangdong, China 🇨🇳
+Current Role: Technical Product Manager @ Swiftplus
+Education: B.Sc. in Electronic Information Engineering, Nanjing University of Posts and Telecommunications (NJUPT) 🎓
+Core Domains: FinTech (Payment Gateways, POS, eWallets) & B2B Hardware Solutions
+Research Focus: AI/ML (YOLOv9, LSTM, Transformers), Smart Cities, Edge IoT Security
 Academic Ambition: Seeking Fully Funded Ph.D. Opportunities in the USA 🇺🇸
-Status: Actively Collaborating & Researching
+Status: Open to High-Impact Research Collaborations & Technical Leadership
 ```
 
-* 📍 **Global Hardware & Tech Hub:** Stationed in **Shenzhen**, spearheading product engineering that couples rapid prototyping with scalable software architecture.
-* 💳 **FinTech & Hardware Convergence:** Proven track record in orchestrating secure payment gateway integrations, point-of-sale (POS) architectures, digital eWallets, and enterprise B2B hardware lifecycle management.
-* 🎓 **Academic Foundation:** Graduated from **Nanjing University (NJU)** with a focus on electronic signals, embedded architecture, and distributed communications.
-* 📚 **IEEE Published Researcher:** Authored and published scholarly work investigating **Smart City infrastructures, edge IoT networks, and cyberattack mitigation protocols**. Currently preparing applications for **fully funded Ph.D. programs in the United States**.
+* 📍 **Shenzhen Hardware & Tech Epicenter:** Based in the global silicon hub, directing end-to-end product lifecycles spanning high-speed hardware manufacturing, embedded telemetry, and cloud microservices.
+* 💳 **FinTech & Hardware Convergence:** Orchestrating enterprise payment infrastructure at **Swiftplus**, bridging ISO payment protocols, digital eWallets, POS terminals, and fault-tolerant financial settlement engines.
+* 🎓 **Rigorous Engineering Foundation:** Graduated with a B.Sc. in Electronic Information Engineering from **Nanjing University of Posts and Telecommunications (NJUPT)**, specializing in signal processing, communication networks, and computational intelligence.
+* 📚 **Published Scholarly Researcher:** Co-authored peer-reviewed publications across **IEEE**, **IET**, and international journals focusing on computer vision (YOLOv9), time-series neural networks (ANN-LSTM), critical infrastructure cyberattack resilience, and biomedical Transformers. Currently seeking **fully funded Ph.D. opportunities in the United States**.
 
 ---
 
@@ -68,7 +68,7 @@ Status: Actively Collaborating & Researching
       <p align="center">
         <img src="https://img.shields.io/badge/Status-In%20Active%20Dev-blue?style=flat-square" />
       </p>
-      <p>Architecting a modular, lightning-fast 2D game runtime engineered with <b>React</b>, <b>Vite</b>, <b>Phaser 3</b>, and wrapped with <b>Capacitor</b> for native iOS/Android/Desktop cross-compilation.</p>
+      <p>Architecting a modular, high-FPS 2D game runtime engineered with <b>React</b>, <b>Vite</b>, <b>Phaser 3</b>, and wrapped with <b>Capacitor</b> for cross-compilation across iOS, Android, and Desktop.</p>
       <sub><b>Tech:</b> TypeScript • Phaser 3 • Vite • Capacitor • WebGL</sub>
     </td>
     <td width="33%" valign="top">
@@ -78,8 +78,8 @@ Status: Actively Collaborating & Researching
           <img src="https://img.shields.io/badge/Live-pickpindrop.com-success?style=flat-square" />
         </a>
       </p>
-      <p>Building high-conversion automated affiliate commerce engines and product indexing pipelines at <b>pickpindrop.com</b>, leveraging edge caching and headless workflows.</p>
-      <sub><b>Tech:</b> Node.js • Cloudflare Workers • Next.js • REST APIs</sub>
+      <p>Building automated product indexing, affiliate aggregation, and edge-cached headless commerce pipelines powering <b>pickpindrop.com</b>.</p>
+      <sub><b>Tech:</b> Node.js • Cloudflare Workers • Next.js • Headless APIs</sub>
     </td>
     <td width="33%" valign="top">
       <h4 align="center">🎬 AI 2D Anime Storytelling</h4>
@@ -93,6 +93,76 @@ Status: Actively Collaborating & Researching
     </td>
   </tr>
 </table>
+
+---
+
+### 🔬 Peer-Reviewed Scholarly Research &amp; Publications
+
+> *"Investigating fault tolerance, adversarial resilience, and neural architectures across hyper-connected urban infrastructures."*
+
+<!-- SCHOLARLY_RESEARCH:START -->
+<table>
+  <tr>
+    <td width="78%">
+      <b>🚗 Real-Time Vehicle License Plate Recognition Using YOLOv9 and OCR Framework</b><br />
+      <sub><b>Authors:</b> <b>MSI Khairul (Md Sadi Iftia)</b>, AFMZ Abadin, MK Hasan, S Sarker, LC Paul, AKMA Habib</sub><br />
+      <sub><b>Venue:</b> IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Computing (QPAIC)</sub><br />
+      <sub><b>Focus:</b> Deep Learning, YOLOv9, Computer Vision, Optical Character Recognition</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://ieeexplore.ieee.org" target="_blank">
+        <img src="https://img.shields.io/badge/IEEE%20Xplore-Conference%20Paper-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Paper" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="78%">
+      <b>🏙️ Air Pollution Prediction and Classification with a Hybrid ANN-LSTM Model in Modern Cities</b><br />
+      <sub><b>Authors:</b> MAI Rafi, MR Sohan, GJ Rayhan, <b>MSI Khairul (Md Sadi Iftia)</b>, AA Noman, MH Nadid</sub><br />
+      <sub><b>Venue:</b> The Institution of Engineering and Technology (IET) Conference Proceedings</sub><br />
+      <sub><b>Focus:</b> Smart Cities, Hybrid ANN-LSTM, Environmental Telemetry, Predictive Analytics</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://digital-library.theiet.org" target="_blank">
+        <img src="https://img.shields.io/badge/IET%20Digital%20Library-Read%20Paper-7B1FA2?style=flat-square&logo=book&logoColor=white" alt="IET Publication" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="78%">
+      <b>🛡️ Smart Cities and Cyberattacks in Communication Networks: A Case Study of Water Treatment Plants</b><br />
+      <sub><b>Authors:</b> AKMA Habib, SP Sanchita, T Mahmud, <b>MSI Khairul (Md Sadi Iftia)</b>, MK Hasan, et al.</sub><br />
+      <sub><b>Venue:</b> Intelligent Infrastructure and Construction Series</sub><br />
+      <sub><b>Focus:</b> Critical Infrastructure Protection, SCADA Security, IoT Threat Models, Network Vulnerability</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://scholar.google.com" target="_blank">
+        <img src="https://img.shields.io/badge/Research-Cybersecurity-00897B?style=flat-square&logo=shield&logoColor=white" alt="Cybersecurity Research" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="78%">
+      <b>🫀 Early Diagnosis of Congenital Heart Disease Using Transformer-Based Deep Learning on ECG Signals</b><br />
+      <sub><b>Authors:</b> MS Rahman, J Zaman, <b>MSI Khairul (Md Sadi Iftia)</b>, MR Islam, Y Zhang</sub><br />
+      <sub><b>Venue:</b> Journal of Donghua University (English Edition)</sub><br />
+      <sub><b>Focus:</b> Transformer Architectures, ECG Signal Processing, Biomedical Artificial Intelligence</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://scholar.google.com" target="_blank">
+        <img src="https://img.shields.io/badge/Journal-Published-1565C0?style=flat-square&logo=readme&logoColor=white" alt="Journal Publication" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center" style="margin-top: 10px;">
+  <a href="https://scholar.google.com/scholar?q=Md+Sadi+Iftia+Khairul" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Scholar-View%20All%20Citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+</div>
+<p align="right"><sub><i>⚡ Dynamic verification sync: 2026-11-15</i></sub></p>
+<!-- SCHOLARLY_RESEARCH:END -->
 
 ---
 
@@ -137,41 +207,13 @@ Status: Actively Collaborating & Researching
 #### FinTech, Hardware &amp; AI Prompt Engineering
 <p>
   <img src="https://img.shields.io/badge/Payment_Gateways-008080?style=for-the-badge&logo=stripe&logoColor=white" alt="Payment Gateways" />
-  <img src="https://img.shields.io/badge/IoT_&_Embedded_Systems-FF6F00?style=for-the-badge&logo=arduino&logoColor=white" alt="IoT" />
+  <img src="https://img.shields.io/badge/B2B_Hardware_POS-FF6F00?style=for-the-badge&logo=arduino&logoColor=white" alt="Hardware" />
+  <img src="https://img.shields.io/badge/YOLOv9_%26_LSTM-3776AB?style=for-the-badge&logo=pytorch&logoColor=white" alt="AI/ML" />
   <img src="https://img.shields.io/badge/Google_Gemini_Pro-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini Pro" />
   <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
-  <img src="https://img.shields.io/badge/AI_Prompt_Engineering-00A67E?style=for-the-badge&logo=openai&logoColor=white" alt="AI Prompting" />
 </p>
 
 </div>
-
----
-
-### 🔬 Scholarly Research &amp; Publications
-
-> *"Investigating fault tolerance, adversarial resilience, and cryptographic telemetry across hyper-connected urban infrastructures."*
-
-<!-- IEEE_RESEARCH:START -->
-<div align="left">
-  <table width="100%">
-    <tr>
-      <td width="75%">
-        <b>🛡️ A Comprehensive Survey on Cyberattack Resiliency in Smart City IoT Infrastructures</b>
-        <br />
-        <sub><b>Authors:</b> Md Sadi (Ifte), et al. • <b>Published in:</b> IEEE Conference / Journal Series</sub>
-        <br />
-        <sub><b>Core Domains:</b> Smart Cities, Edge Computing, IoT Threat Models, Intrusion Detection Systems</sub>
-      </td>
-      <td align="center" width="25%">
-        <a href="https://ieeexplore.ieee.org" target="_blank">
-          <img src="https://img.shields.io/badge/IEEE%20Xplore-Read%20Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Publication" />
-        </a>
-      </td>
-    </tr>
-  </table>
-  <p align="right"><sub><i>⚡ Dynamic verification sync: 2026-11-15</i></sub></p>
-</div>
-<!-- IEEE_RESEARCH:END -->
 
 ---
 

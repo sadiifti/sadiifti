@@ -1,9 +1,9 @@
 /**
  * Dynamic GitHub Profile README Updater
- * Author: Md Sadi (Ifte) [@sadiifti]
+ * Author: Md Sadi Iftia [@sadiifti]
  * 
  * Fetches latest YouTube uploads via channel RSS (no API key required!)
- * and formats IEEE Research highlights to keep the profile dynamically up-to-date.
+ * and formats peer-reviewed scholarly publications (IEEE, IET, Journals).
  */
 
 import fs from 'node:fs';
@@ -14,8 +14,6 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const README_PATH = path.resolve(__dirname, '../README.md');
 
-// YouTube Channel ID (passed from GitHub Actions secret/env or default fallback)
-// To get your channel ID: Open your channel -> View Page Source -> Search for "channel_id"
 const YOUTUBE_CHANNEL_ID = process.env.YOUTUBE_CHANNEL_ID || '';
 const MAX_VIDEOS = 3;
 
@@ -24,7 +22,7 @@ const MAX_VIDEOS = 3;
  */
 async function fetchLatestYouTubeVideos(channelId) {
   if (!channelId) {
-    console.log('ℹ️ No YOUTUBE_CHANNEL_ID supplied in env; preserving showcase/default anime content.');
+    console.log('ℹ️ No YOUTUBE_CHANNEL_ID supplied in env; preserving showcase anime content.');
     return null;
   }
 
@@ -131,31 +129,73 @@ function buildYouTubeMarkdown(videos) {
 }
 
 /**
- * Builds IEEE Research publication block
+ * Builds Scholarly Research & Publications List
  */
-function buildIEEEResearchMarkdown() {
+function buildScholarlyResearchMarkdown() {
   const lastUpdated = new Date().toISOString().split('T')[0];
 
   return `
-<div align="left">
-  <table width="100%">
-    <tr>
-      <td width="75%">
-        <b>🛡️ A Comprehensive Survey on Cyberattack Resiliency in Smart City IoT Infrastructures</b>
-        <br />
-        <sub><b>Authors:</b> Md Sadi (Ifte), et al. • <b>Published in:</b> IEEE Conference / Journal Series</sub>
-        <br />
-        <sub><b>Core Domains:</b> Smart Cities, Edge Computing, IoT Threat Models, Intrusion Detection Systems</sub>
-      </td>
-      <td align="center" width="25%">
-        <a href="https://ieeexplore.ieee.org" target="_blank">
-          <img src="https://img.shields.io/badge/IEEE%20Xplore-Read%20Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE Publication" />
-        </a>
-      </td>
-    </tr>
-  </table>
-  <p align="right"><sub><i>⚡ Dynamic verification sync: ${lastUpdated}</i></sub></p>
-</div>`;
+<table>
+  <tr>
+    <td width="78%">
+      <b>🚗 Real-Time Vehicle License Plate Recognition Using YOLOv9 and OCR Framework</b><br />
+      <sub><b>Authors:</b> <b>MSI Khairul (Md Sadi Iftia)</b>, AFMZ Abadin, MK Hasan, S Sarker, LC Paul, AKMA Habib</sub><br />
+      <sub><b>Venue:</b> IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence, and Computing (QPAIC)</sub><br />
+      <sub><b>Focus:</b> Deep Learning, YOLOv9, Computer Vision, Optical Character Recognition</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://ieeexplore.ieee.org" target="_blank">
+        <img src="https://img.shields.io/badge/IEEE%20Xplore-Conference%20Paper-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Paper" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="78%">
+      <b>🏙️ Air Pollution Prediction and Classification with a Hybrid ANN-LSTM Model in Modern Cities</b><br />
+      <sub><b>Authors:</b> MAI Rafi, MR Sohan, GJ Rayhan, <b>MSI Khairul (Md Sadi Iftia)</b>, AA Noman, MH Nadid</sub><br />
+      <sub><b>Venue:</b> The Institution of Engineering and Technology (IET) Conference Proceedings</sub><br />
+      <sub><b>Focus:</b> Smart Cities, Hybrid ANN-LSTM, Environmental Telemetry, Predictive Analytics</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://digital-library.theiet.org" target="_blank">
+        <img src="https://img.shields.io/badge/IET%20Digital%20Library-Read%20Paper-7B1FA2?style=flat-square&logo=book&logoColor=white" alt="IET Publication" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="78%">
+      <b>🛡️ Smart Cities and Cyberattacks in Communication Networks: A Case Study of Water Treatment Plants</b><br />
+      <sub><b>Authors:</b> AKMA Habib, SP Sanchita, T Mahmud, <b>MSI Khairul (Md Sadi Iftia)</b>, MK Hasan, et al.</sub><br />
+      <sub><b>Venue:</b> Intelligent Infrastructure and Construction Series</sub><br />
+      <sub><b>Focus:</b> Critical Infrastructure Protection, SCADA Security, IoT Threat Models, Network Vulnerability</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://scholar.google.com" target="_blank">
+        <img src="https://img.shields.io/badge/Research-Cybersecurity-00897B?style=flat-square&logo=shield&logoColor=white" alt="Cybersecurity Research" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="78%">
+      <b>🫀 Early Diagnosis of Congenital Heart Disease Using Transformer-Based Deep Learning on ECG Signals</b><br />
+      <sub><b>Authors:</b> MS Rahman, J Zaman, <b>MSI Khairul (Md Sadi Iftia)</b>, MR Islam, Y Zhang</sub><br />
+      <sub><b>Venue:</b> Journal of Donghua University (English Edition)</sub><br />
+      <sub><b>Focus:</b> Transformer Architectures, ECG Signal Processing, Biomedical Artificial Intelligence</sub>
+    </td>
+    <td align="center" width="22%">
+      <a href="https://scholar.google.com" target="_blank">
+        <img src="https://img.shields.io/badge/Journal-Published-1565C0?style=flat-square&logo=readme&logoColor=white" alt="Journal Publication" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center" style="margin-top: 10px;">
+  <a href="https://scholar.google.com/scholar?q=Md+Sadi+Iftia+Khairul" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Scholar-View%20All%20Citations-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+</div>
+<p align="right"><sub><i>⚡ Dynamic verification sync: ${lastUpdated}</i></sub></p>`;
 }
 
 /**
@@ -195,12 +235,12 @@ async function main() {
   const ytMarkdown = buildYouTubeMarkdown(videos);
   readme = injectSection(readme, '<!-- YOUTUBE_FEED:START -->', '<!-- YOUTUBE_FEED:END -->', ytMarkdown);
 
-  // 2. IEEE Research dynamic injection
-  const ieeeMarkdown = buildIEEEResearchMarkdown();
-  readme = injectSection(readme, '<!-- IEEE_RESEARCH:START -->', '<!-- IEEE_RESEARCH:END -->', ieeeMarkdown);
+  // 2. Scholarly Research dynamic injection
+  const scholarlyMarkdown = buildScholarlyResearchMarkdown();
+  readme = injectSection(readme, '<!-- SCHOLARLY_RESEARCH:START -->', '<!-- SCHOLARLY_RESEARCH:END -->', scholarlyMarkdown);
 
   fs.writeFileSync(README_PATH, readme, 'utf8');
-  console.log('✅ README.md successfully updated with latest dynamic content!');
+  console.log('✅ README.md successfully updated with latest verified scholarly & dynamic content!');
 }
 
 main().catch(err => {

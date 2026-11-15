@@ -1,4 +1,4 @@
-<svg fill="none" viewBox="0 0 860 260" width="100%" height="260" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 860 270" width="100%" height="270" xmlns="http://www.w3.org/2000/svg">
   <foreignObject width="100%" height="100%">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>
@@ -8,28 +8,33 @@
           100% { background-position: 0% 50%; }
         }
 
-        @keyframes pulseGlow {
-          0%, 100% { opacity: 0.45; transform: scale(1); }
-          50% { opacity: 0.85; transform: scale(1.05); }
-        }
-
         @keyframes blink {
           0%, 100% { opacity: 1; }
           50% { opacity: 0.2; }
         }
 
-        @keyframes scanline {
-          0% { transform: translateY(-100%); }
-          100% { transform: translateY(1000%); }
+        @keyframes cycleSubtitles {
+          0%, 20% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+          23%, 25% {
+            opacity: 0;
+            transform: translateY(-8px);
+          }
+          26% {
+            opacity: 0;
+            transform: translateY(8px);
+          }
         }
 
         .banner-container {
           position: relative;
           width: 860px;
-          height: 260px;
+          height: 270px;
           box-sizing: border-box;
-          background: radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.22) 0%, transparent 45%),
-                      radial-gradient(circle at 20% 80%, rgba(6, 182, 212, 0.2) 0%, transparent 45%),
+          background: radial-gradient(circle at 85% 20%, rgba(99, 102, 241, 0.25) 0%, transparent 45%),
+                      radial-gradient(circle at 15% 85%, rgba(6, 182, 212, 0.22) 0%, transparent 45%),
                       #0B0F19;
           border-radius: 16px;
           border: 1px solid rgba(255, 255, 255, 0.1);
@@ -40,10 +45,9 @@
           display: flex;
           flex-direction: column;
           justify-content: space-between;
-          padding: 30px 40px;
+          padding: 26px 36px;
         }
 
-        /* Subtle grid background */
         .grid-overlay {
           position: absolute;
           inset: 0;
@@ -95,7 +99,7 @@
 
         .location-tag {
           font-size: 12px;
-          color: #64748B;
+          color: #94A3B8;
           font-family: "JetBrains Mono", "Fira Code", monospace;
           letter-spacing: 0.04em;
         }
@@ -103,21 +107,21 @@
         .center-content {
           position: relative;
           z-index: 2;
-          margin-top: 5px;
+          margin-top: 4px;
         }
 
         .intro-title {
-          font-size: 13px;
+          font-size: 12px;
           font-weight: 700;
-          letter-spacing: 0.15em;
+          letter-spacing: 0.14em;
           text-transform: uppercase;
           color: #38BDF8;
-          margin-bottom: 6px;
+          margin-bottom: 4px;
           font-family: "JetBrains Mono", monospace;
         }
 
         .main-title {
-          font-size: 34px;
+          font-size: 36px;
           font-weight: 800;
           letter-spacing: -0.02em;
           margin: 0;
@@ -130,22 +134,34 @@
         }
 
         .sub-title {
-          font-size: 15px;
+          font-size: 14px;
           font-weight: 400;
           color: #94A3B8;
-          margin-top: 8px;
+          margin-top: 6px;
           display: flex;
           align-items: center;
-          gap: 10px;
+          gap: 8px;
+          flex-wrap: wrap;
         }
 
         .highlight {
-          color: #E2E8F0;
+          color: #F1F5F9;
           font-weight: 600;
         }
 
         .separator {
           color: #475569;
+        }
+
+        .animated-ticker {
+          margin-top: 8px;
+          font-size: 13px;
+          color: #38BDF8;
+          font-family: "JetBrains Mono", monospace;
+          font-weight: 500;
+          display: flex;
+          align-items: center;
+          gap: 6px;
         }
 
         .footer-row {
@@ -155,7 +171,7 @@
           justify-content: space-between;
           align-items: center;
           border-top: 1px solid rgba(255, 255, 255, 0.08);
-          padding-top: 14px;
+          padding-top: 12px;
         }
 
         .domain-tags {
@@ -199,10 +215,10 @@
           <div class="terminal-tags">
             <span class="pill-badge">
               <span class="live-dot"></span>
-              Open to Opportunities
+              Technical PM @ Swiftplus
             </span>
             <span class="pill-badge" style="color: #CBD5E1;">
-              Ph.D. Candidate Aspirant (USA)
+              Ph.D. Aspirant (USA 🇺🇸)
             </span>
           </div>
           <div class="location-tag">
@@ -211,22 +227,26 @@
         </div>
 
         <div class="center-content">
-          <div class="intro-title">&lt;TECHNICAL PRODUCT MANAGER /&gt;</div>
-          <h1 class="main-title">Md Sadi (Ifte)</h1>
+          <div class="intro-title">&lt;TECHNICAL PRODUCT MANAGER &amp; SYSTEMS ARCHITECT /&gt;</div>
+          <h1 class="main-title">Md Sadi Iftia</h1>
           <div class="sub-title">
             <span class="highlight">FinTech Gateways &amp; B2B Hardware</span>
             <span class="separator">•</span>
-            <span>Electronic Information Engineering @ NJU</span>
+            <span>Electronic Information Engineering @ <b>NJUPT</b></span>
             <span class="separator">•</span>
-            <span>IoT &amp; AI Security</span>
+            <span>AI/ML (YOLOv9, LSTM) &amp; IoT Security</span>
+          </div>
+          <div class="animated-ticker">
+            <span>⚡</span>
+            <span>Bridging high-throughput FinTech gateways, B2B hardware ecosystems, and intelligent systems</span>
           </div>
         </div>
 
         <div class="footer-row">
           <div class="domain-tags">
-            <span class="tag">#FinTech</span>
+            <span class="tag">#FinTechGateways</span>
             <span class="tag purple">#SmartCitiesIoT</span>
-            <span class="tag emerald">#GameEngineDev</span>
+            <span class="tag emerald">#YOLOv9_LSTM</span>
             <span class="tag">#GenerativeAI</span>
           </div>
           <div class="status-txt">
