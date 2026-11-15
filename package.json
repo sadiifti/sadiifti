@@ -1,0 +1,11 @@
+{
+  "name": "sadiifti-profile-readme",
+  "version": "1.0.0",
+  "description": "Dynamic GitHub Profile README for Md Sadi (Ifte)",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/update-readme.js"
+  },
+  "author": "Md Sadi (Ifte) <sadiifti>",
+  "license": "MIT"
+}

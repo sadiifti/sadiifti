@@ -1,0 +1,239 @@
+<svg fill="none" viewBox="0 0 860 260" width="100%" height="260" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>
+        @keyframes gradientShift {
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+
+        @keyframes pulseGlow {
+          0%, 100% { opacity: 0.45; transform: scale(1); }
+          50% { opacity: 0.85; transform: scale(1.05); }
+        }
+
+        @keyframes blink {
+          0%, 100% { opacity: 1; }
+          50% { opacity: 0.2; }
+        }
+
+        @keyframes scanline {
+          0% { transform: translateY(-100%); }
+          100% { transform: translateY(1000%); }
+        }
+
+        .banner-container {
+          position: relative;
+          width: 860px;
+          height: 260px;
+          box-sizing: border-box;
+          background: radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.22) 0%, transparent 45%),
+                      radial-gradient(circle at 20% 80%, rgba(6, 182, 212, 0.2) 0%, transparent 45%),
+                      #0B0F19;
+          border-radius: 16px;
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(99, 102, 241, 0.15);
+          overflow: hidden;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+          color: #F8FAFC;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          padding: 30px 40px;
+        }
+
+        /* Subtle grid background */
+        .grid-overlay {
+          position: absolute;
+          inset: 0;
+          background-image: 
+            linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+          background-size: 32px 32px;
+          pointer-events: none;
+        }
+
+        .top-row {
+          position: relative;
+          z-index: 2;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+
+        .terminal-tags {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+        }
+
+        .pill-badge {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          background: rgba(255, 255, 255, 0.06);
+          border: 1px solid rgba(255, 255, 255, 0.12);
+          backdrop-filter: blur(10px);
+          border-radius: 20px;
+          padding: 4px 14px;
+          font-size: 11px;
+          font-weight: 600;
+          letter-spacing: 0.05em;
+          text-transform: uppercase;
+          color: #94A3B8;
+        }
+
+        .live-dot {
+          width: 7px;
+          height: 7px;
+          background-color: #10B981;
+          border-radius: 50%;
+          box-shadow: 0 0 8px #10B981;
+          animation: blink 2s infinite ease-in-out;
+        }
+
+        .location-tag {
+          font-size: 12px;
+          color: #64748B;
+          font-family: "JetBrains Mono", "Fira Code", monospace;
+          letter-spacing: 0.04em;
+        }
+
+        .center-content {
+          position: relative;
+          z-index: 2;
+          margin-top: 5px;
+        }
+
+        .intro-title {
+          font-size: 13px;
+          font-weight: 700;
+          letter-spacing: 0.15em;
+          text-transform: uppercase;
+          color: #38BDF8;
+          margin-bottom: 6px;
+          font-family: "JetBrains Mono", monospace;
+        }
+
+        .main-title {
+          font-size: 34px;
+          font-weight: 800;
+          letter-spacing: -0.02em;
+          margin: 0;
+          line-height: 1.15;
+          background: linear-gradient(135deg, #FFFFFF 20%, #93C5FD 55%, #C084FC 100%);
+          background-size: 200% 200%;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          animation: gradientShift 8s ease infinite;
+        }
+
+        .sub-title {
+          font-size: 15px;
+          font-weight: 400;
+          color: #94A3B8;
+          margin-top: 8px;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+
+        .highlight {
+          color: #E2E8F0;
+          font-weight: 600;
+        }
+
+        .separator {
+          color: #475569;
+        }
+
+        .footer-row {
+          position: relative;
+          z-index: 2;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          border-top: 1px solid rgba(255, 255, 255, 0.08);
+          padding-top: 14px;
+        }
+
+        .domain-tags {
+          display: flex;
+          gap: 8px;
+        }
+
+        .tag {
+          font-size: 11px;
+          padding: 3px 10px;
+          border-radius: 6px;
+          background: rgba(14, 165, 233, 0.1);
+          color: #38BDF8;
+          border: 1px solid rgba(56, 189, 248, 0.2);
+          font-family: "JetBrains Mono", monospace;
+        }
+
+        .tag.purple {
+          background: rgba(168, 85, 247, 0.1);
+          color: #C084FC;
+          border: 1px solid rgba(192, 132, 252, 0.2);
+        }
+
+        .tag.emerald {
+          background: rgba(16, 185, 129, 0.1);
+          color: #34D399;
+          border: 1px solid rgba(52, 211, 153, 0.2);
+        }
+
+        .status-txt {
+          font-size: 11px;
+          color: #64748B;
+          font-family: "JetBrains Mono", monospace;
+        }
+      </style>
+
+      <div class="banner-container">
+        <div class="grid-overlay"></div>
+
+        <div class="top-row">
+          <div class="terminal-tags">
+            <span class="pill-badge">
+              <span class="live-dot"></span>
+              Open to Opportunities
+            </span>
+            <span class="pill-badge" style="color: #CBD5E1;">
+              Ph.D. Candidate Aspirant (USA)
+            </span>
+          </div>
+          <div class="location-tag">
+            <span>📍 Shenzhen, China</span>
+          </div>
+        </div>
+
+        <div class="center-content">
+          <div class="intro-title">&lt;TECHNICAL PRODUCT MANAGER /&gt;</div>
+          <h1 class="main-title">Md Sadi (Ifte)</h1>
+          <div class="sub-title">
+            <span class="highlight">FinTech Gateways &amp; B2B Hardware</span>
+            <span class="separator">•</span>
+            <span>Electronic Information Engineering @ NJU</span>
+            <span class="separator">•</span>
+            <span>IoT &amp; AI Security</span>
+          </div>
+        </div>
+
+        <div class="footer-row">
+          <div class="domain-tags">
+            <span class="tag">#FinTech</span>
+            <span class="tag purple">#SmartCitiesIoT</span>
+            <span class="tag emerald">#GameEngineDev</span>
+            <span class="tag">#GenerativeAI</span>
+          </div>
+          <div class="status-txt">
+            <code>github.com/sadiifti</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
